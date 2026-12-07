@@ -1,0 +1,41 @@
+# Models, weights, and private user data (never commit)
+*.onnx
+*.onnx_data
+*.tflite
+*.bin
+*.npz
+*.npy
+*.safetensors
+*.pt
+*.pth
+*.csv
+*.zip
+*.tar
+/data/
+/models/
+/results/
+/exports/
+labels*.json
+!model_manifest.example.json
+!android/gradle/wrapper/gradle-wrapper.jar
+
+# Android / Gradle
+android/.gradle/
+android/local.properties
+android/**/build/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.keystore
+*.jks
+
+# Python / OS / IDE
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
